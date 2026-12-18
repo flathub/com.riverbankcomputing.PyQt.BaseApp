@@ -7,8 +7,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://files.pythonhosted.org/packages/0d/d6/4108ef066e4a8452b393d5acd03fed176d7178c0512b2ecf564dc8dcf796/sip-6.17.1.tar.gz",
-            "sha256": "34e2c1389e25394f5ba3c6b9d999d04373baf8d7161410536d444f48226d2f50",
+            "url": "https://files.pythonhosted.org/packages/21/e7/8ed4c1c47bd8ebe7802578192e98f513308e9023fdc65c7d36a07aa80da2/sip-6.17.4.tar.gz",
+            "sha256": "a184c7d01adc6de0bccb50278b604e1ad45c22a6c0493f2b516d8e847e6732a9",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "sip"
