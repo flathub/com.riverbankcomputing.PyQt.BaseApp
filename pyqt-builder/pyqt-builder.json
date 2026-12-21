@@ -7,8 +7,8 @@
     "sources": [
         {
             "type": "file",
-            "url": "https://files.pythonhosted.org/packages/01/3d/eae24a561b731624ed44dc5d0f047e1b14d22497ac602e9739a8cb416561/pyqt_builder-1.20.1.tar.gz",
-            "sha256": "b303cd9ec7a04100ecb66fcbcae432c409e22a98153249bf504db5900a361de3",
+            "url": "https://files.pythonhosted.org/packages/41/8a/7422250da3d670b11063823f830a97cbce388a2f43b741c99d56e007df02/pyqt_builder-1.22.0.tar.gz",
+            "sha256": "7d1ca8bfa4f95460ff13f4e663efa78d35da3737aef67ba5fd051975d3fdb0f4",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "PyQt-builder"
