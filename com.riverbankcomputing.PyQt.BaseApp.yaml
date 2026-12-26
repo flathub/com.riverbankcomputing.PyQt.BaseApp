@@ -7,7 +7,7 @@ command: QtWebEngineProcess
 separate-locales: false
 base: io.qt.qtwebengine.BaseApp
 base-version: '6.11'
-x-base-commit: 7e78be2bcc31ed2bb9324cb97cc49dde27c57749c94086702ce81d312b328952
+x-base-commit: 785e66efbb96317cd49e62ef4665d14977055e9789c865e9fb4cd3243184fa51
 modules:
   - name: lib_python
     buildsystem: simple
