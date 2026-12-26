@@ -31,8 +31,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://files.pythonhosted.org/packages/0e/07/c9ed0bd428df6f87183fca565a79fee19fa7c88c7f00a7f011ab4379e77a/PyQt5-5.15.11.tar.gz",
-            "sha256": "fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52",
+            "url": "https://files.pythonhosted.org/packages/c8/76/51d28baafbc600c8327f75231869fec8cf2b137fd7f1e82596bfe0ca500b/pyqt5-5.15.13.tar.gz",
+            "sha256": "8a39f40d294488a9ad1d0a482f92a6a581a444ae5c746ef07fe4c27d51052a5f",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "PyQt5"
