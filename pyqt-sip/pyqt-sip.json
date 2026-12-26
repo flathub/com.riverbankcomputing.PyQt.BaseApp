@@ -8,8 +8,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://files.pythonhosted.org/packages/f3/31/5ef342de9faee0f3801088946ae103db9b9eaeba3d6a64fefd5ce74df244/pyqt5_sip-12.18.0.tar.gz",
-            "sha256": "71c37db75a0664325de149f43e2a712ec5fa1f90429a21dafbca005cb6767f94",
+            "url": "https://files.pythonhosted.org/packages/be/49/f42cbe1c9c2763ef2c46c89971d72741fe948cb0e77cde01f1eaf2e67782/pyqt5_sip-12.20.2.tar.gz",
+            "sha256": "c62db22bf7ef3a82e196f01276e103523128b3ebbd5c8240811cb4bc4d609aee",
             "x-checker-data": {
                 "type": "pypi",
                 "name": "PyQt5-sip"
