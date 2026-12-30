@@ -67,6 +67,7 @@ While the following Python modules are dependencies of the mentioned build tools
 | 6.9        | No         | Yes         |
 | 6.10       | No         | Yes         |
 | 6.11       | Yes        | Yes         |
+| 6.12       | Yes        | Yes         |
 
 ## How to use?
 
